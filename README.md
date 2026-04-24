@@ -1,3 +1,6 @@
+> [!WARNING]
+> This bot will no longer work since FiveM removed their status API.
+
 # Cfx.re Discord Status Bot
 
 Provides updates on the status of Cfx.re directly in your Discord server
